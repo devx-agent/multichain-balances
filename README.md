@@ -7,12 +7,14 @@ Everything here is read-only. It never asks for keys and never moves funds.
 | | What | Cost |
 |---|---|---|
 | **CLI / stdio MCP** `devx-multichain-balances` (v2) | Client for the hosted API below. One chain (native + USDC, USDT on Tron) is free; `all` / `multichain_balances` is the paid call, paid from **your own** wallet key | free / 0.002 USDC |
-| **Remote MCP** `https://wallet-balances.nextill-pos.workers.dev/mcp` | `basic_balance` (one chain, free) + `multichain_balances_info` | free |
+| **Remote MCP** `https://balances.madebydevx.com/mcp` | `basic_balance` (one chain, free) + `multichain_balances_info` | free |
 | **HTTP API** `GET /v1/balances` | Up to 3 addresses (one EVM, one Solana, one Tron) → native + USDC, USDT, DAI, EURC, bridged USDC, WETH, WBTC/cbBTC per EVM chain; SOL + USDC/USDT (SPL); TRX + USDT/USDC (TRC-20); plus up to 10 custom tokens (ERC-20, SPL mint, TRC-20). Block numbers/slots included, stablecoin face-value total | 0.002 USDC via [x402](https://x402.org) on Base |
 
-Live: https://wallet-balances.nextill-pos.workers.dev · token list: [/tokens.json](https://wallet-balances.nextill-pos.workers.dev/tokens.json)
+Live: https://balances.madebydevx.com · token list: [/tokens.json](https://balances.madebydevx.com/tokens.json)
 
 ## CLI
+
+**Already using npm 2.1.0?** Configure `DEVX_BALANCES_URL=https://balances.madebydevx.com` in your shell or MCP client's environment. This published build still defaults to the retired host. The remote MCP above needs no npm install or environment override.
 
 ```sh
 npx devx-multichain-balances 9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM          # free: SOL + USDC on Solana
@@ -31,17 +33,17 @@ How paying works: the CLI asks the API for its x402 quote, checks that it is USD
 Claude Desktop / Cursor (stdio):
 
 ```json
-{ "mcpServers": { "multichain-balances": { "command": "npx", "args": ["-y", "devx-multichain-balances", "mcp"], "env": { "X402_PRIVATE_KEY": "0x... (optional, enables the paid tool)" } } } }
+{ "mcpServers": { "multichain-balances": { "command": "npx", "args": ["-y", "devx-multichain-balances", "mcp"], "env": { "DEVX_BALANCES_URL": "https://balances.madebydevx.com", "X402_PRIVATE_KEY": "0x... (optional, enables the paid tool)" } } } }
 ```
 
-Or remote (streamable HTTP): `https://wallet-balances.nextill-pos.workers.dev/mcp` (free tool + info only)
+Or remote (streamable HTTP): `https://balances.madebydevx.com/mcp` (free tool + info only)
 
 Tools: `basic_balance` (free), `multichain_balances` (0.002 USDC per call, pays only if `X402_PRIVATE_KEY` is set and never above 0.01 USDC, otherwise returns the quote), `multichain_balances_info`.
 
 ## Paid hosted call (x402)
 
 ```
-GET https://wallet-balances.nextill-pos.workers.dev/v1/balances?address=0x...,<solana>,<T...>[&chains=base,ethereum,solana,tron][&tokens=base:0xToken,solana:<mint>,tron:<T...>]
+GET https://balances.madebydevx.com/v1/balances?address=0x...,<solana>,<T...>[&chains=base,ethereum,solana,tron][&tokens=base:0xToken,solana:<mint>,tron:<T...>]
 ```
 
 * Answers `402` with an x402 v1 body (`X-PAYMENT`, network `base`) and a v2 `PAYMENT-REQUIRED` header (`PAYMENT-SIGNATURE`, `eip155:8453`). Both work. `POST` with a JSON body works too.
@@ -56,7 +58,7 @@ GET https://wallet-balances.nextill-pos.workers.dev/v1/balances?address=0x...,<s
 * The stablecoin total is face value (1 token = 1 unit), not a market price.
 * Data comes from free public RPC nodes (publicnode.com with fallbacks: mainnet-beta / Tatum gateway for Solana, TronGrid for Tron). Identical calls within 20 s may be served from a short per-instance cache (`cache.hit`).
 
-OpenAPI: [/openapi.json](https://wallet-balances.nextill-pos.workers.dev/openapi.json) · Terms: [/terms](https://wallet-balances.nextill-pos.workers.dev/terms)
+OpenAPI: [/openapi.json](https://balances.madebydevx.com/openapi.json) · Terms: [/terms](https://balances.madebydevx.com/terms)
 
 ## Related DevX tools
 

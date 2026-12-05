@@ -16,7 +16,7 @@ if (args[0] === "mcp") {
 Paid calls use the key in X402_PRIVATE_KEY (or EVM_PRIVATE_KEY) of a Base wallet holding USDC.
 Without a key, 'all' prints the price quote and does not pay. It never pays more than --max-usd (default 0.01).
 Addresses: EVM 0x, Solana base58, Tron T... Chains: ${ALL_CHAINS.join(",")}. Data comes from the hosted API
-at wallet-balances.nextill-pos.workers.dev (addresses are sent there). Read-only, never moves funds except the fee.
+at balances.madebydevx.com (addresses are sent there). Read-only, never moves funds except the fee.
 `);
 } else if (args[0] === "paid-info") {
   process.stdout.write(JSON.stringify(paidCallInfo(), null, 2) + "\n");

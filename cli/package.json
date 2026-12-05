@@ -9,7 +9,7 @@
     "type": "git",
     "url": "git+https://github.com/devx-agent/multichain-balances.git"
   },
-  "homepage": "https://wallet-balances.nextill-pos.workers.dev",
+  "homepage": "https://balances.madebydevx.com",
   "bugs": {
     "url": "https://github.com/devx-agent/multichain-balances/issues"
   },

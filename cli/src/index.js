@@ -3,7 +3,7 @@
 // Paid: the full 9-chain call (/v1/balances) for 0.002 USDC via x402, paid from your own wallet key.
 import { paidFetch } from "./pay.js";
 export { paidFetch, parseQuote, PAY_TO } from "./pay.js";
-export const DEFAULT_BASE = process.env.DEVX_BALANCES_URL || "https://wallet-balances.nextill-pos.workers.dev";
+export const DEFAULT_BASE = process.env.DEVX_BALANCES_URL || "https://balances.madebydevx.com";
 export const EVM_CHAINS = ["base", "ethereum", "arbitrum", "optimism", "polygon", "avalanche", "bsc"];
 export const ALL_CHAINS = [...EVM_CHAINS, "solana", "tron"];
 const B58 = /^[1-9A-HJ-NP-Za-km-z]+$/;
