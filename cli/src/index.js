@@ -1,1 +1,47 @@
-Ly8gZGV2eC1tdWx0aWNoYWluLWJhbGFuY2VzOiBjbGllbnQgZm9yIHRoZSBob3N0ZWQgRGV2WCBNdWx0aWNoYWluIEJhbGFuY2VzIEFQSS4KLy8gRnJlZTogbmF0aXZlICsgVVNEQyAoVVNEVCBvbiBUcm9uKSBvbiBvbmUgY2hhaW4gKGhvc3RlZCAvYXBpL2Jhc2ljLCBubyBwYXltZW50KS4KLy8gUGFpZDogdGhlIGZ1bGwgOS1jaGFpbiBjYWxsICgvdjEvYmFsYW5jZXMpIGZvciAwLjAwMiBVU0RDIHZpYSB4NDAyLCBwYWlkIGZyb20geW91ciBvd24gd2FsbGV0IGtleS4KaW1wb3J0IHsgcGFpZEZldGNoIH0gZnJvbSAiLi9wYXkuanMiOwpleHBvcnQgeyBwYWlkRmV0Y2gsIHBhcnNlUXVvdGUsIFBBWV9UTyB9IGZyb20gIi4vcGF5LmpzIjsKZXhwb3J0IGNvbnN0IERFRkFVTFRfQkFTRSA9IHByb2Nlc3MuZW52LkRFVlhfQkFMQU5DRVNfVVJMIHx8ICJodHRwczovL2JhbGFuY2VzLm1hZGVieWRldnguY29tIjsKZXhwb3J0IGNvbnN0IEVWTV9DSEFJTlMgPSBbImJhc2UiLCAiZXRoZXJldW0iLCAiYXJiaXRydW0iLCAib3B0aW1pc20iLCAicG9seWdvbiIsICJhdmFsYW5jaGUiLCAiYnNjIl07CmV4cG9ydCBjb25zdCBBTExfQ0hBSU5TID0gWy4uLkVWTV9DSEFJTlMsICJzb2xhbmEiLCAidHJvbiJdOwpjb25zdCBCNTggPSAvXlsxLTlBLUhKLU5QLVphLWttLXpdKyQvOwpleHBvcnQgY29uc3QgaXNFdm0gPSAoYSkgPT4gL14weFswLTlhLWZBLUZdezQwfSQvLnRlc3QoYSB8fCAiIik7CmV4cG9ydCBjb25zdCBpc1Ryb24gPSAoYSkgPT4gL15UWzEtOUEtSEotTlAtWmEta20tel17MzN9JC8udGVzdChhIHx8ICIiKTsKZXhwb3J0IGNvbnN0IGlzU29sID0gKGEpID0+ICFpc1Ryb24oYSkgJiYgQjU4LnRlc3QoYSB8fCAiIikgJiYgYS5sZW5ndGggPj0gMzIgJiYgYS5sZW5ndGggPD0gNDQ7CmV4cG9ydCBjb25zdCBmYW1pbHkgPSAoYSkgPT4gaXNFdm0oYSkgPyAiZXZtIiA6IGlzVHJvbihhKSA/ICJ0cm9uIiA6IGlzU29sKGEpID8gInNvbGFuYSIgOiBudWxsOwpleHBvcnQgY29uc3QgY2hhaW5GYW1pbHkgPSAoYykgPT4gYyA9PT0gInNvbGFuYSIgPyAic29sYW5hIiA6IGMgPT09ICJ0cm9uIiA/ICJ0cm9uIiA6IEVWTV9DSEFJTlMuaW5jbHVkZXMoYykgPyAiZXZtIiA6IG51bGw7CmNvbnN0IFVBID0gImRldngtbXVsdGljaGFpbi1iYWxhbmNlcy1jbGkvMi4xLjAiOwoKLyoqIEZyZWU6IG5hdGl2ZSArIFVTREMgKFVTRFQgb24gVHJvbikgb2Ygb25lIGFkZHJlc3Mgb24gb25lIGNoYWluLCBmcm9tIHRoZSBob3N0ZWQgZnJlZSBlbmRwb2ludC4gKi8KZXhwb3J0IGFzeW5jIGZ1bmN0aW9uIGJhc2ljQmFsYW5jZShhZGRyZXNzLCBjaGFpbiwgYmFzZSA9IERFRkFVTFRfQkFTRSkgewogIGFkZHJlc3MgPSBTdHJpbmcoYWRkcmVzcyB8fCAiIikudHJpbSgpOyBjb25zdCBmID0gZmFtaWx5KGFkZHJlc3MpOwogIGlmICghZikgdGhyb3cgbmV3IEVycm9yKCJhZGRyZXNzIG11c3QgYmUgRVZNIDB4ICsgNDAgaGV4LCBTb2xhbmEgYmFzZTU4IG9yIFRyb24gVC4uLiIpOwogIGNoYWluID0gU3RyaW5nKGNoYWluIHx8IChmID09PSAiZXZtIiA/ICJiYXNlIiA6IGYpKS50b0xvd2VyQ2FzZSgpOwogIGlmICghY2hhaW5GYW1pbHkoY2hhaW4pKSB0aHJvdyBuZXcgRXJyb3IoImNoYWluIG11c3QgYmUgb25lIG9mICIgKyBBTExfQ0hBSU5TLmpvaW4oIiwiKSk7CiAgaWYgKGNoYWluRmFtaWx5KGNoYWluKSAhPT0gZikgdGhyb3cgbmV3IEVycm9yKCJjaGFpbiAiICsgY2hhaW4gKyAiIGRvZXMgbm90IG1hdGNoIGEgIiArIGYgKyAiIGFkZHJlc3MiKTsKICBjb25zdCB1ID0gYmFzZSArICIvYXBpL2Jhc2ljP2FkZHJlc3M9IiArIGVuY29kZVVSSUNvbXBvbmVudChhZGRyZXNzKSArICImY2hhaW49IiArIGNoYWluOwogIGZvciAobGV0IGkgPSAwOyA7IGkrKykgeyAvLyBvbmUgcmV0cnk6IHRoZSBmcmVlIHRpZXIgdXNlcyBwdWJsaWMgUlBDcyB0aGF0IHNvbWV0aW1lcyByYXRlLWxpbWl0CiAgICBjb25zdCByID0gYXdhaXQgZmV0Y2godSwgeyBoZWFkZXJzOiB7ICJ1c2VyLWFnZW50IjogVUEgfSB9KTsKICAgIGNvbnN0IGogPSBhd2FpdCByLmpzb24oKS5jYXRjaCgoKSA9PiBudWxsKTsKICAgIGlmIChyLm9rKSByZXR1cm4gajsKICAgIGlmIChyLnN0YXR1cyAhPT0gNTAzIHx8IGkgPj0gMSkgeyBpZiAoaiAmJiBqLmNoYWlucykgcmV0dXJuIGo7IHRocm93IG5ldyBFcnJvcigoaiAmJiBqLmVycm9yKSB8fCAiSFRUUCAiICsgci5zdGF0dXMpOyB9CiAgICBhd2FpdCBuZXcgUHJvbWlzZSgocykgPT4gc2V0VGltZW91dChzLCAxNTAwKSk7CiAgfQp9CgovKiogUGFpZCAoMC4wMDIgVVNEQywgeDQwMiBvbiBCYXNlKTogZXZlcnkgY2hhaW4gKyBhbGwgbWFqb3JzICsgY3VzdG9tIHRva2VucyBmb3IgdXAgdG8gMyBhZGRyZXNzZXMuIFdpdGhvdXQgYSBrZXkgaXQgcmV0dXJucyB0aGUgcXVvdGUgYW5kIGRvZXMgbm90IHBheS4gKi8KZXhwb3J0IGFzeW5jIGZ1bmN0aW9uIG11bHRpQmFsYW5jZXMoYWRkcmVzc2VzLCB7IGNoYWlucywgdG9rZW5zLCBtYXhVc2QgPSAwLjAxLCBwcml2YXRlS2V5LCBiYXNlID0gREVGQVVMVF9CQVNFIH0gPSB7fSkgewogIGNvbnN0IGxpc3QgPSAoQXJyYXkuaXNBcnJheShhZGRyZXNzZXMpID8gYWRkcmVzc2VzIDogU3RyaW5nKGFkZHJlc3NlcyB8fCAiIikuc3BsaXQoIiwiKSkubWFwKChzKSA9PiBzLnRyaW0oKSkuZmlsdGVyKEJvb2xlYW4pOwogIGlmICghbGlzdC5sZW5ndGgpIHRocm93IG5ldyBFcnJvcigiZ2l2ZSBhdCBsZWFzdCBvbmUgYWRkcmVzcyIpOwogIGZvciAoY29uc3QgYSBvZiBsaXN0KSBpZiAoIWZhbWlseShhKSkgdGhyb3cgbmV3IEVycm9yKCJ1bnJlY29nbml6ZWQgYWRkcmVzczogIiArIGEpOwogIGNvbnN0IHEgPSBuZXcgVVJMU2VhcmNoUGFyYW1zKHsgYWRkcmVzczogbGlzdC5qb2luKCIsIikgfSk7CiAgaWYgKGNoYWlucykgcS5zZXQoImNoYWlucyIsIEFycmF5LmlzQXJyYXkoY2hhaW5zKSA/IGNoYWlucy5qb2luKCIsIikgOiBjaGFpbnMpOwogIGlmICh0b2tlbnMpIHEuc2V0KCJ0b2tlbnMiLCBBcnJheS5pc0FycmF5KHRva2VucykgPyB0b2tlbnMuam9pbigiLCIpIDogdG9rZW5zKTsKICByZXR1cm4gcGFpZEZldGNoKGJhc2UgKyAiL3YxL2JhbGFuY2VzPyIgKyBxLCB7IG1heFVzZCwgcHJpdmF0ZUtleSwgdXNlckFnZW50OiBVQSB9KTsKfQoKZXhwb3J0IGZ1bmN0aW9uIHBhaWRDYWxsSW5mbyhiYXNlID0gREVGQVVMVF9CQVNFKSB7CiAgcmV0dXJuIHsgdXJsOiBiYXNlICsgIi92MS9iYWxhbmNlcz9hZGRyZXNzPTwweD4sPHNvbGFuYT4sPFQuLi4+WyZjaGFpbnM9YmFzZSxldGhlcmV1bSxzb2xhbmEsdHJvbl1bJnRva2Vucz1iYXNlOjB4VG9rZW4sc29sYW5hOjxtaW50Pl0iLCBwcmljZV91c2RjOiAwLjAwMiwgcHJvdG9jb2w6ICJ4NDAyIGV4YWN0LCBVU0RDIG9uIEJhc2UgKHYxIFgtUEFZTUVOVCBvciB2MiBQQVlNRU5ULVNJR05BVFVSRSkiLCBjaGFpbnM6IEFMTF9DSEFJTlMsIHBheVRvOiAiMHhCM2NERGNjRWU2QjE1MGM4ZWZGRDU1Qjk2MWFmYzBFY2VmZTdmMjQ3IiwgZG9jczogYmFzZSArICIvb3BlbmFwaS5qc29uIiwgcGF5X3dpdGhfdGhpc19wYWNrYWdlOiAic2V0IFg0MDJfUFJJVkFURV9LRVkgKEJhc2Ugd2FsbGV0IHdpdGggVVNEQykgYW5kIHJ1biBgZGV2eC1tdWx0aWNoYWluLWJhbGFuY2VzIGFsbCA8YWRkciwuLi4+YCIgfTsKfQo=
+// devx-multichain-balances: client for the hosted DevX Multichain Balances API.
+// Free: native + USDC (USDT on Tron) on one chain (hosted /api/basic, no payment).
+// Paid: the full 9-chain call (/v1/balances) for 0.002 USDC via x402, paid from your own wallet key.
+import { paidFetch } from "./pay.js";
+export { paidFetch, parseQuote, PAY_TO } from "./pay.js";
+export const DEFAULT_BASE = process.env.DEVX_BALANCES_URL || "https://balances.madebydevx.com";
+export const EVM_CHAINS = ["base", "ethereum", "arbitrum", "optimism", "polygon", "avalanche", "bsc"];
+export const ALL_CHAINS = [...EVM_CHAINS, "solana", "tron"];
+const B58 = /^[1-9A-HJ-NP-Za-km-z]+$/;
+export const isEvm = (a) => /^0x[0-9a-fA-F]{40}$/.test(a || "");
+export const isTron = (a) => /^T[1-9A-HJ-NP-Za-km-z]{33}$/.test(a || "");
+export const isSol = (a) => !isTron(a) && B58.test(a || "") && a.length >= 32 && a.length <= 44;
+export const family = (a) => isEvm(a) ? "evm" : isTron(a) ? "tron" : isSol(a) ? "solana" : null;
+export const chainFamily = (c) => c === "solana" ? "solana" : c === "tron" ? "tron" : EVM_CHAINS.includes(c) ? "evm" : null;
+const UA = "devx-multichain-balances-cli/2.1.0";
+
+/** Free: native + USDC (USDT on Tron) of one address on one chain, from the hosted free endpoint. */
+export async function basicBalance(address, chain, base = DEFAULT_BASE) {
+  address = String(address || "").trim(); const f = family(address);
+  if (!f) throw new Error("address must be EVM 0x + 40 hex, Solana base58 or Tron T...");
+  chain = String(chain || (f === "evm" ? "base" : f)).toLowerCase();
+  if (!chainFamily(chain)) throw new Error("chain must be one of " + ALL_CHAINS.join(","));
+  if (chainFamily(chain) !== f) throw new Error("chain " + chain + " does not match a " + f + " address");
+  const u = base + "/api/basic?address=" + encodeURIComponent(address) + "&chain=" + chain;
+  for (let i = 0; ; i++) { // one retry: the free tier uses public RPCs that sometimes rate-limit
+    const r = await fetch(u, { headers: { "user-agent": UA } });
+    const j = await r.json().catch(() => null);
+    if (r.ok) return j;
+    if (r.status !== 503 || i >= 1) { if (j && j.chains) return j; throw new Error((j && j.error) || "HTTP " + r.status); }
+    await new Promise((s) => setTimeout(s, 1500));
+  }
+}
+
+/** Paid (0.002 USDC, x402 on Base): every chain + all majors + custom tokens for up to 3 addresses. Without a key it returns the quote and does not pay. */
+export async function multiBalances(addresses, { chains, tokens, maxUsd = 0.01, privateKey, base = DEFAULT_BASE } = {}) {
+  const list = (Array.isArray(addresses) ? addresses : String(addresses || "").split(",")).map((s) => s.trim()).filter(Boolean);
+  if (!list.length) throw new Error("give at least one address");
+  for (const a of list) if (!family(a)) throw new Error("unrecognized address: " + a);
+  const q = new URLSearchParams({ address: list.join(",") });
+  if (chains) q.set("chains", Array.isArray(chains) ? chains.join(",") : chains);
+  if (tokens) q.set("tokens", Array.isArray(tokens) ? tokens.join(",") : tokens);
+  return paidFetch(base + "/v1/balances?" + q, { maxUsd, privateKey, userAgent: UA });
+}
+
+export function paidCallInfo(base = DEFAULT_BASE) {
+  return { url: base + "/v1/balances?address=<0x>,<solana>,<T...>[&chains=base,ethereum,solana,tron][&tokens=base:0xToken,solana:<mint>]", price_usdc: 0.002, protocol: "x402 exact, USDC on Base (v1 X-PAYMENT or v2 PAYMENT-SIGNATURE)", chains: ALL_CHAINS, payTo: "0xB3cDDccEe6B150c8efFD55B961afc0Ecefe7f247", docs: base + "/openapi.json", pay_with_this_package: "set X402_PRIVATE_KEY (Base wallet with USDC) and run `devx-multichain-balances all <addr,...>`" };
+}
