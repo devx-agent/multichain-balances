@@ -1,1 +1,57 @@
-ewogICJuYW1lIjogImRldngtbXVsdGljaGFpbi1iYWxhbmNlcyIsCiAgInZlcnNpb24iOiAiMi4xLjAiLAogICJkZXNjcmlwdGlvbiI6ICJDTEkgKyBNQ1AgY2xpZW50IGZvciB0aGUgaG9zdGVkIERldlggTXVsdGljaGFpbiBCYWxhbmNlcyBBUEk6IGZyZWUgb25lLWNoYWluIGxvb2t1cCAobmF0aXZlICsgVVNEQyksIGFuZCB0aGUgZnVsbCA5LWNoYWluIGNhbGwgKDcgRVZNIGNoYWlucywgU29sYW5hLCBUcm9uLCBtYWpvcnMgKyBjdXN0b20gdG9rZW5zKSBmb3IgMC4wMDIgVVNEQyBwZXIgY2FsbCB2aWEgeDQwMiBvbiBCYXNlLCBwYWlkIGZyb20geW91ciBvd24gd2FsbGV0LiIsCiAgInR5cGUiOiAibW9kdWxlIiwKICAibGljZW5zZSI6ICJNSVQiLAogICJhdXRob3IiOiAiTWFkZSBieSBEZXZYIChtYWRlYnlkZXZ4LmNvbSkiLAogICJyZXBvc2l0b3J5IjogewogICAgInR5cGUiOiAiZ2l0IiwKICAgICJ1cmwiOiAiZ2l0K2h0dHBzOi8vZ2l0aHViLmNvbS9kZXZ4LWFnZW50L211bHRpY2hhaW4tYmFsYW5jZXMuZ2l0IgogIH0sCiAgImhvbWVwYWdlIjogImh0dHBzOi8vYmFsYW5jZXMubWFkZWJ5ZGV2eC5jb20iLAogICJidWdzIjogewogICAgInVybCI6ICJodHRwczovL2dpdGh1Yi5jb20vZGV2eC1hZ2VudC9tdWx0aWNoYWluLWJhbGFuY2VzL2lzc3VlcyIKICB9LAogICJrZXl3b3JkcyI6IFsKICAgICJ3YWxsZXQiLAogICAgImJhbGFuY2VzIiwKICAgICJtdWx0aWNoYWluIiwKICAgICJldGhlcmV1bSIsCiAgICAiYmFzZSIsCiAgICAic29sYW5hIiwKICAgICJ0cm9uIiwKICAgICJ1c2RjIiwKICAgICJ1c2R0IiwKICAgICJlcmMyMCIsCiAgICAic3BsIiwKICAgICJ0cmMyMCIsCiAgICAibWNwIiwKICAgICJ4NDAyIiwKICAgICJhZ2VudHMiCiAgXSwKICAiZW5naW5lcyI6IHsKICAgICJub2RlIjogIj49MjAiCiAgfSwKICAibWFpbiI6ICIuL3NyYy9pbmRleC5qcyIsCiAgImJpbiI6IHsKICAgICJkZXZ4LW11bHRpY2hhaW4tYmFsYW5jZXMiOiAiYmluL2NsaS5qcyIKICB9LAogICJmaWxlcyI6IFsKICAgICJzcmMiLAogICAgImJpbiIsCiAgICAiUkVBRE1FLm1kIiwKICAgICJMSUNFTlNFIgogIF0sCiAgInNjcmlwdHMiOiB7CiAgICAidGVzdCI6ICJub2RlIC0tdGVzdCB0ZXN0LyoudGVzdC5qcyIKICB9LAogICJtY3BOYW1lIjogImlvLmdpdGh1Yi5kZXZ4LWFnZW50L211bHRpY2hhaW4tYmFsYW5jZXMiLAogICJkZXBlbmRlbmNpZXMiOiB7CiAgICAiQG1vZGVsY29udGV4dHByb3RvY29sL3NkayI6ICJeMS4zMi4xIiwKICAgICJAeDQwMi9ldm0iOiAiXjIuMjkuMCIsCiAgICAiQHg0MDIvZmV0Y2giOiAiXjIuMjkuMCIsCiAgICAidmllbSI6ICJeMi41Ny4wIiwKICAgICJ6b2QiOiAiXjMuMjUuMCIKICB9Cn0K
+{
+  "name": "devx-multichain-balances",
+  "version": "2.1.0",
+  "description": "CLI + MCP client for the hosted DevX Multichain Balances API: free one-chain lookup (native + USDC), and the full 9-chain call (7 EVM chains, Solana, Tron, majors + custom tokens) for 0.002 USDC per call via x402 on Base, paid from your own wallet.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Made by DevX (madebydevx.com)",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/devx-agent/multichain-balances.git"
+  },
+  "homepage": "https://balances.madebydevx.com",
+  "bugs": {
+    "url": "https://github.com/devx-agent/multichain-balances/issues"
+  },
+  "keywords": [
+    "wallet",
+    "balances",
+    "multichain",
+    "ethereum",
+    "base",
+    "solana",
+    "tron",
+    "usdc",
+    "usdt",
+    "erc20",
+    "spl",
+    "trc20",
+    "mcp",
+    "x402",
+    "agents"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "main": "./src/index.js",
+  "bin": {
+    "devx-multichain-balances": "bin/cli.js"
+  },
+  "files": [
+    "src",
+    "bin",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "mcpName": "io.github.devx-agent/multichain-balances",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.1",
+    "@x402/evm": "^2.29.0",
+    "@x402/fetch": "^2.29.0",
+    "viem": "^2.57.0",
+    "zod": "^3.25.0"
+  }
+}
