@@ -1,1 +1,13 @@
-ewogICIkc2NoZW1hIjogImh0dHBzOi8vc3RhdGljLm1vZGVsY29udGV4dHByb3RvY29sLmlvL3NjaGVtYXMvMjAyNS0xMi0xMS9zZXJ2ZXIuc2NoZW1hLmpzb24iLAogICJuYW1lIjogImlvLmdpdGh1Yi5kZXZ4LWFnZW50L211bHRpY2hhaW4tYmFsYW5jZXMiLAogICJ0aXRsZSI6ICJEZXZYIE11bHRpY2hhaW4gQmFsYW5jZXMiLAogICJkZXNjcmlwdGlvbiI6ICJCYWxhbmNlcyBvbiA3IEVWTSBjaGFpbnMsIFNvbGFuYSwgVHJvbjogZnJlZSBvbmUtY2hhaW4gbG9va3VwOyBmdWxsIGNhbGwgMC4wMDIgVVNEQyB2aWEgeDQwMi4iLAogICJ2ZXJzaW9uIjogIjIuMS4wIiwKICAid2Vic2l0ZVVybCI6ICJodHRwczovL2JhbGFuY2VzLm1hZGVieWRldnguY29tIiwKICAicmVwb3NpdG9yeSI6IHsgInVybCI6ICJodHRwczovL2dpdGh1Yi5jb20vZGV2eC1hZ2VudC9tdWx0aWNoYWluLWJhbGFuY2VzIiwgInNvdXJjZSI6ICJnaXRodWIiIH0sCiAgInBhY2thZ2VzIjogWwogICAgeyAicmVnaXN0cnlUeXBlIjogIm5wbSIsICJpZGVudGlmaWVyIjogImRldngtbXVsdGljaGFpbi1iYWxhbmNlcyIsICJ2ZXJzaW9uIjogIjIuMS4wIiwgInRyYW5zcG9ydCI6IHsgInR5cGUiOiAic3RkaW8iIH0sICJwYWNrYWdlQXJndW1lbnRzIjogWyB7ICJ0eXBlIjogInBvc2l0aW9uYWwiLCAidmFsdWUiOiAibWNwIiB9IF0gfQogIF0sCiAgInJlbW90ZXMiOiBbIHsgInR5cGUiOiAic3RyZWFtYWJsZS1odHRwIiwgInVybCI6ICJodHRwczovL2JhbGFuY2VzLm1hZGVieWRldnguY29tL21jcCIgfSBdCn0K
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.devx-agent/multichain-balances",
+  "title": "DevX Multichain Balances",
+  "description": "Balances on 7 EVM chains, Solana, Tron: free one-chain lookup; full call 0.002 USDC via x402.",
+  "version": "2.1.0",
+  "websiteUrl": "https://balances.madebydevx.com",
+  "repository": { "url": "https://github.com/devx-agent/multichain-balances", "source": "github" },
+  "packages": [
+    { "registryType": "npm", "identifier": "devx-multichain-balances", "version": "2.1.0", "transport": { "type": "stdio" }, "packageArguments": [ { "type": "positional", "value": "mcp" } ] }
+  ],
+  "remotes": [ { "type": "streamable-http", "url": "https://balances.madebydevx.com/mcp" } ]
+}
