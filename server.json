@@ -1,13 +1,41 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.devx-agent/multichain-balances",
-  "title": "DevX Multichain Balances",
   "description": "Balances on 7 EVM chains, Solana, Tron: free one-chain lookup; full call 0.002 USDC via x402.",
-  "version": "2.1.0",
+  "title": "DevX Multichain Balances",
+  "repository": {
+    "url": "https://github.com/devx-agent/multichain-balances",
+    "source": "github"
+  },
+  "version": "2.1.1",
   "websiteUrl": "https://balances.madebydevx.com",
-  "repository": { "url": "https://github.com/devx-agent/multichain-balances", "source": "github" },
   "packages": [
-    { "registryType": "npm", "identifier": "devx-multichain-balances", "version": "2.1.0", "transport": { "type": "stdio" }, "packageArguments": [ { "type": "positional", "value": "mcp" } ] }
+    {
+      "registryType": "npm",
+      "identifier": "devx-multichain-balances",
+      "version": "2.1.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "packageArguments": [
+        {
+          "type": "positional",
+          "value": "mcp"
+        }
+      ],
+      "environmentVariables": [
+        {
+          "name": "DEVX_BALANCES_URL",
+          "description": "Use the public DevX Balances domain with the published 2.1.0 CLI.",
+          "value": "https://balances.madebydevx.com"
+        }
+      ]
+    }
   ],
-  "remotes": [ { "type": "streamable-http", "url": "https://balances.madebydevx.com/mcp" } ]
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://balances.madebydevx.com/mcp"
+    }
+  ]
 }
