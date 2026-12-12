@@ -1,0 +1,33 @@
+name: Publish MCP Registry metadata 2.1.1
+
+on:
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  publish:
+    if: github.repository == 'devx-agent/multichain-balances' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      id-token: write
+    steps:
+      - name: Fetch and verify the exact reviewed manifest and publisher
+        shell: bash
+        run: |
+          set -euo pipefail
+          curl --proto '=https' --tlsv1.2 --fail --silent --show-error --location --max-time 30 --output server.json "https://raw.githubusercontent.com/devx-agent/multichain-balances/${GITHUB_SHA}/server.json"
+          echo 'e9aa7a813c5b54e5c431572d6df6a1cc822e09c8ac520e7d3e17a4102ea891fb  server.json' | sha256sum --check
+          curl --proto '=https' --tlsv1.2 --fail --silent --show-error --location --max-time 45 --output publisher.tar.gz 'https://github.com/modelcontextprotocol/registry/releases/download/v1.8.26/mcp-publisher_linux_amd64.tar.gz'
+          echo '0236fbded8db89b856ac1497158895350e29343e57d6106647ee30cd570af2e6  publisher.tar.gz' | sha256sum --check
+          tar -xOzf publisher.tar.gz mcp-publisher > mcp-publisher
+          chmod 700 mcp-publisher
+          curl --proto '=https' --fail --silent --show-error --max-time 15 -H 'Content-Type: application/json' --data-binary @server.json 'https://registry.modelcontextprotocol.io/v0.1/validate' | jq -e '.valid == true'
+      - name: Publish only this metadata release through GitHub OIDC
+        shell: bash
+        run: |
+          set -euo pipefail
+          ./mcp-publisher login github-oidc --registry=https://registry.modelcontextprotocol.io
+          ./mcp-publisher publish server.json
+          ./mcp-publisher logout
